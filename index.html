@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Zow | シータヒーリングで本来の自分へ戻る</title>
+    <meta
+      name="description"
+      content="La Zowのシータヒーリングセッション。潜在意識の思い込みや感情のブロックをやさしく整え、人生の流れを軽やかに変えていくための個人セッションです。"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', "serif"],
+              sans: ['"Noto Sans JP"', "sans-serif"],
+            },
+            colors: {
+              sand: "#f6f1ea",
+              sage: "#8fa899",
+              moss: "#607567",
+              gold: "#c6a86c",
+              sky: "#d7e8ef",
+              ink: "#273233",
+            },
+            boxShadow: {
+              glow: "0 24px 80px rgba(84, 103, 94, 0.16)",
+              soft: "0 12px 30px rgba(57, 74, 69, 0.10)",
+            },
+            backgroundImage: {
+              "hero-overlay":
+                "linear-gradient(135deg, rgba(19, 35, 43, 0.60), rgba(92, 117, 102, 0.30))",
+              "section-wash":
+                "radial-gradient(circle at top left, rgba(215, 232, 239, 0.8), transparent 42%), radial-gradient(circle at bottom right, rgba(198, 168, 108, 0.18), transparent 32%)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background:
+          radial-gradient(circle at top, rgba(215, 232, 239, 0.75), transparent 28%),
+          linear-gradient(180deg, #f7f5f0 0%, #faf9f6 36%, #f5f1ea 100%);
+      }
+
+      .glass {
+        backdrop-filter: blur(14px);
+        background: rgba(250, 248, 244, 0.72);
+      }
+
+      .reveal {
+        animation: floatIn 0.8s ease-out both;
+      }
+
+      .reveal-delay-1 {
+        animation-delay: 0.12s;
+      }
+
+      .reveal-delay-2 {
+        animation-delay: 0.24s;
+      }
+
+      .reveal-delay-3 {
+        animation-delay: 0.36s;
+      }
+
+      @keyframes floatIn {
+        from {
+          opacity: 0;
+          transform: translateY(28px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body class="font-sans text-ink antialiased">
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-50">
+      <div class="mx-auto max-w-7xl px-4 pt-4 sm:px-6 lg:px-8">
+        <div class="glass rounded-full border border-white/60 px-5 py-3 shadow-soft">
+          <div class="flex items-center justify-between gap-4">
+            <a href="#top" class="flex items-center gap-3">
+              <div
+                class="flex h-11 w-11 items-center justify-center rounded-full border border-sage/30 bg-white/80 font-serif text-lg text-moss shadow-sm"
+              >
+                LZ
+              </div>
+              <div>
+                <p class="font-serif text-2xl leading-none text-moss">La Zow</p>
+                <p class="text-[11px] uppercase tracking-[0.28em] text-moss/70">
+                  Theta Healing
+                </p>
+              </div>
+            </a>
+            <nav class="hidden items-center gap-7 text-sm text-ink/80 md:flex">
+              <a class="transition hover:text-moss" href="#about-theta">シータヒーリングとは</a>
+              <a class="transition hover:text-moss" href="#benefits">変化と体感</a>
+              <a class="transition hover:text-moss" href="#practitioner">自己紹介</a>
+              <a class="transition hover:text-moss" href="#testimonials">お客様の声</a>
+            </nav>
+            <a
+              href="https://la-zow.square.site/"
+              target="_blank"
+              rel="noreferrer"
+              class="hidden rounded-full bg-moss px-5 py-3 text-sm font-medium text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-ink md:inline-flex"
+            >
+              セッションを予約する
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="relative min-h-screen overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80"
+          alt="静かな山と空の風景"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
+        <div class="absolute inset-0 bg-hero-overlay"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#f7f5f0]"></div>
+        <div class="relative mx-auto flex min-h-screen max-w-7xl items-end px-4 pb-16 pt-36 sm:px-6 lg:px-8">
+          <div class="grid w-full gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+            <div class="max-w-3xl text-white">
+              <p
+                class="reveal inline-flex rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs uppercase tracking-[0.28em] text-white/80"
+              >
+                Infinite Possibilities, Grounded in Clarity
+              </p>
+              <h1
+                class="reveal reveal-delay-1 mt-6 font-serif text-5xl leading-[0.95] sm:text-6xl lg:text-7xl"
+              >
+                思い込みを手放し、
+                <span class="block text-sand">本来の流れへ戻る。</span>
+              </h1>
+              <p
+                class="reveal reveal-delay-2 mt-6 max-w-2xl text-lg leading-8 text-white/85 sm:text-xl"
+              >
+                La Zowのシータヒーリングは、潜在意識にある制限的な信念や感情のブロックにやさしくアプローチし、
+                心・感情・人生の流れを軽やかに整える個人セッションです。
+              </p>
+              <div class="reveal reveal-delay-3 mt-8 flex flex-col gap-4 sm:flex-row">
+                <a
+                  href="https://la-zow.square.site/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="inline-flex items-center justify-center rounded-full bg-sand px-7 py-4 text-sm font-semibold text-ink shadow-glow transition hover:-translate-y-1 hover:bg-white"
+                >
+                  セッションを予約する
+                </a>
+                <a
+                  href="#about-theta"
+                  class="inline-flex items-center justify-center rounded-full border border-white/40 px-7 py-4 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
+                >
+                  シータヒーリングを知る
+                </a>
+              </div>
+              <div class="mt-10 flex flex-wrap gap-6 text-sm text-white/75">
+                <p>オンライン対応</p>
+                <p>1対1のカウンセリング形式</p>
+                <p>LINE相談も可能</p>
+              </div>
+            </div>
+
+            <div class="reveal reveal-delay-2 lg:justify-self-end">
+              <div class="glass max-w-md rounded-[2rem] border border-white/50 p-6 shadow-glow">
+                <p class="text-xs uppercase tracking-[0.3em] text-moss/70">For You If...</p>
+                <ul class="mt-4 space-y-4 text-sm leading-7 text-ink/80">
+                  <li class="rounded-2xl bg-white/70 px-4 py-3">
+                    気持ちはあるのに、なぜか前に進めない
+                  </li>
+                  <li class="rounded-2xl bg-white/70 px-4 py-3">
+                    人間関係や仕事で同じパターンを繰り返してしまう
+                  </li>
+                  <li class="rounded-2xl bg-white/70 px-4 py-3">
+                    不安や重さを整えて、自分らしい感覚を取り戻したい
+                  </li>
+                </ul>
+                <a
+                  href="https://lin.ee/ajvKGGu"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="mt-6 inline-flex items-center justify-center rounded-full border border-sage/30 px-5 py-3 text-sm font-medium text-moss transition hover:border-moss hover:bg-white"
+                >
+                  LINEで相談する
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- What Is Theta Healing -->
+      <section id="about-theta" class="relative py-24 sm:py-28">
+        <div class="absolute inset-0 bg-section-wash"></div>
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <p class="text-sm uppercase tracking-[0.28em] text-moss/70">
+                What Is Theta Healing
+              </p>
+              <h2 class="mt-4 font-serif text-4xl text-ink sm:text-5xl">
+                シータヒーリングとは？
+              </h2>
+              <p class="mt-6 max-w-2xl text-base leading-8 text-ink/75 sm:text-lg">
+                シータヒーリングは、深い瞑想状態で潜在意識にアクセスし、
+                今の自分を止めている思考や感情、信念のパターンに気づき、
+                変化をサポートしていくセッションです。
+                難しい知識がなくても大丈夫。対話を通して、今のあなたに必要なテーマを一緒に見ていきます。
+              </p>
+              <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-3xl bg-white/80 p-5 shadow-soft">
+                  <p class="text-sm font-semibold text-moss">潜在意識の信念を見つける</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/70">
+                    無意識に握っている「私はこうだ」という思い込みを丁寧に確認します。
+                  </p>
+                </div>
+                <div class="rounded-3xl bg-white/80 p-5 shadow-soft">
+                  <p class="text-sm font-semibold text-moss">感情のブロックをゆるめる</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/70">
+                    焦り、不安、怒り、重さの背景にある感情をやさしく整えます。
+                  </p>
+                </div>
+                <div class="rounded-3xl bg-white/80 p-5 shadow-soft">
+                  <p class="text-sm font-semibold text-moss">人間関係や人生のパターンを見直す</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/70">
+                    恋愛、家族、仕事、お金など、繰り返しやすいテーマにも対応します。
+                  </p>
+                </div>
+                <div class="rounded-3xl bg-white/80 p-5 shadow-soft">
+                  <p class="text-sm font-semibold text-moss">心の静けさと明確さを取り戻す</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/70">
+                    迷いが整理され、自分の感覚に戻るきっかけをつくります。
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="relative">
+              <div class="absolute -left-5 top-8 h-24 w-24 rounded-full bg-sky/80 blur-2xl"></div>
+              <div class="absolute -right-6 bottom-6 h-28 w-28 rounded-full bg-gold/20 blur-3xl"></div>
+              <div class="relative overflow-hidden rounded-[2rem] shadow-glow">
+                <img
+                  src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80"
+                  alt="穏やかな水辺で静かに呼吸するイメージ"
+                  class="h-full min-h-[520px] w-full object-cover"
+                />
+                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#243030]/90 to-transparent p-8 text-white">
+                  <p class="text-xs uppercase tracking-[0.28em] text-white/70">Simple & Gentle</p>
+                  <p class="mt-3 text-lg leading-8 text-white/90">
+                    「スピリチュアルだけど曖昧」ではなく、
+                    今感じている悩みを言葉にしながら進める、受けやすいセッション設計です。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Who This Is For -->
+      <section class="py-24 sm:py-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <p class="text-sm uppercase tracking-[0.28em] text-moss/70">Who This Is For</p>
+            <h2 class="mt-4 font-serif text-4xl text-ink sm:text-5xl">
+              こんな方におすすめです
+            </h2>
+            <p class="mt-5 text-base leading-8 text-ink/72 sm:text-lg">
+              今の悩みを整理したい方から、人生の転機で深く向き合いたい方まで。
+              「理由はわからないけれど、流れを変えたい」という感覚がある方にも合っています。
+            </p>
+          </div>
+          <div class="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+            <article class="rounded-[2rem] border border-white/70 bg-white/85 p-6 shadow-soft">
+              <p class="font-serif text-3xl text-moss">01</p>
+              <h3 class="mt-4 text-lg font-semibold text-ink">ずっと心が忙しく、疲れやすい</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                ストレスや焦りが抜けず、休んでも回復しにくい感覚がある方に。
+              </p>
+            </article>
+            <article class="rounded-[2rem] border border-white/70 bg-white/85 p-6 shadow-soft">
+              <p class="font-serif text-3xl text-moss">02</p>
+              <h3 class="mt-4 text-lg font-semibold text-ink">同じ人間関係の悩みを繰り返している</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                パートナー、家族、職場で同じパターンに戻ってしまう方に。
+              </p>
+            </article>
+            <article class="rounded-[2rem] border border-white/70 bg-white/85 p-6 shadow-soft">
+              <p class="font-serif text-3xl text-moss">03</p>
+              <h3 class="mt-4 text-lg font-semibold text-ink">自信や方向性を見失っている</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                本当はどうしたいのか、自分の感覚をもう一度取り戻したい方に。
+              </p>
+            </article>
+            <article class="rounded-[2rem] border border-white/70 bg-white/85 p-6 shadow-soft">
+              <p class="font-serif text-3xl text-moss">04</p>
+              <h3 class="mt-4 text-lg font-semibold text-ink">深い感情の癒しを求めている</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                過去の経験や感情の重さを整理し、軽くなりたい方に。
+              </p>
+            </article>
+            <article class="rounded-[2rem] border border-white/70 bg-white/85 p-6 shadow-soft">
+              <p class="font-serif text-3xl text-moss">05</p>
+              <h3 class="mt-4 text-lg font-semibold text-ink">エネルギーワークに興味はあるが不安</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                ふわっとした説明ではなく、対話ベースで安心して受けたい方に。
+              </p>
+            </article>
+            <article class="rounded-[2rem] border border-white/70 bg-white/85 p-6 shadow-soft">
+              <p class="font-serif text-3xl text-moss">06</p>
+              <h3 class="mt-4 text-lg font-semibold text-ink">人生を次の段階へ進めたい</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                タイミングの切り替えに合わせて、自分の土台を整えたい方に。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits / Outcomes -->
+      <section id="benefits" class="bg-[#eef2ed] py-24 sm:py-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+            <div class="max-w-3xl">
+              <p class="text-sm uppercase tracking-[0.28em] text-moss/70">Benefits</p>
+              <h2 class="mt-4 font-serif text-4xl text-ink sm:text-5xl">
+                セッション後に感じやすい変化
+              </h2>
+            </div>
+            <p class="max-w-2xl text-base leading-8 text-ink/72 sm:text-lg">
+              現在のサイトにある「すっきりした感覚」「ほっとして緩む感覚」などの体感を、
+              もっと伝わりやすく整理しています。
+            </p>
+          </div>
+          <div class="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-5">
+            <div class="rounded-[2rem] bg-white p-6 shadow-soft">
+              <div class="text-3xl text-gold">✦</div>
+              <h3 class="mt-4 text-lg font-semibold">感情が整理される</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                気持ちの渋滞がゆるみ、頭と心に余白が戻ります。
+              </p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-6 shadow-soft">
+              <div class="text-3xl text-gold">✦</div>
+              <h3 class="mt-4 text-lg font-semibold">不安や緊張がやわらぐ</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                張りつめていた感覚がほどけ、呼吸が深くなりやすくなります。
+              </p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-6 shadow-soft">
+              <div class="text-3xl text-gold">✦</div>
+              <h3 class="mt-4 text-lg font-semibold">人間関係に変化が出る</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                相手との距離感や受け取り方が変わり、関係性が軽くなることがあります。
+              </p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-6 shadow-soft">
+              <div class="text-3xl text-gold">✦</div>
+              <h3 class="mt-4 text-lg font-semibold">自己理解が深まる</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                「なぜそう感じるのか」が見えやすくなり、選択に迷いにくくなります。
+              </p>
+            </div>
+            <div class="rounded-[2rem] bg-white p-6 shadow-soft">
+              <div class="text-3xl text-gold">✦</div>
+              <h3 class="mt-4 text-lg font-semibold">前に進む感覚が戻る</h3>
+              <p class="mt-3 text-sm leading-7 text-ink/68">
+                無理やり頑張るのではなく、自然と動ける感覚につながります。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Practitioner -->
+      <section id="practitioner" class="py-24 sm:py-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+            <div class="relative">
+              <div class="absolute -left-5 top-10 h-24 w-24 rounded-full bg-sage/20 blur-2xl"></div>
+              <div class="overflow-hidden rounded-[2rem] shadow-glow">
+                <img
+                  src="https://images.pexels.com/photos/17564939/pexels-photo-17564939.jpeg?cs=srgb&dl=pexels-josh-hild-1270765-17564939.jpg&fm=jpg"
+                  alt="自然の中で静かに目を閉じる日本人女性のウェルネスイメージ"
+                  class="h-full min-h-[540px] w-full object-cover"
+                />
+              </div>
+            </div>
+            <div>
+              <p class="text-sm uppercase tracking-[0.28em] text-moss/70">About The Practitioner</p>
+              <h2 class="mt-4 font-serif text-4xl text-ink sm:text-5xl">
+                安心して話せることも、
+                <span class="block">変化のはじまりです。</span>
+              </h2>
+              <p class="mt-6 text-base leading-8 text-ink/75 sm:text-lg">
+                La Zowでは、ただ癒すだけでなく「今どこでつまずいているのか」を一緒に言葉にしながら進めていきます。
+                現在のサイトにあるお客様の声からも、やさしく包み込むような空気感と、マンツーマンで伴走する姿勢が伝わってきます。
+              </p>
+              <div class="mt-8 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-3xl border border-sage/15 bg-white/80 p-5 shadow-soft">
+                  <p class="text-sm font-semibold text-moss">1対1の丁寧なセッション</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/68">
+                    その場の状態を見ながら、理解度やペースに合わせて進行します。
+                  </p>
+                </div>
+                <div class="rounded-3xl border border-sage/15 bg-white/80 p-5 shadow-soft">
+                  <p class="text-sm font-semibold text-moss">やわらかく、具体的なサポート</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/68">
+                    抽象的な話だけではなく、現実の悩みに結びつけて整えていきます。
+                  </p>
+                </div>
+              </div>
+              <div class="mt-8 rounded-[2rem] bg-[#f4efe6] p-6 shadow-soft">
+                <p class="text-sm leading-7 text-ink/75">
+                  実際のプロフィール文や資格一覧、実績年数、顔写真はこのセクションに差し替えやすい構成です。
+                  今回はライブサイトの雰囲気をもとに、信頼感を高める紹介ブロックとして再設計しています。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section class="bg-white/70 py-24 sm:py-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <p class="text-sm uppercase tracking-[0.28em] text-moss/70">How It Works</p>
+            <h2 class="mt-4 font-serif text-4xl text-ink sm:text-5xl">
+              セッションの流れ
+            </h2>
+          </div>
+          <div class="mt-12 grid gap-6 lg:grid-cols-3">
+            <div class="rounded-[2rem] bg-sand p-8 shadow-soft">
+              <div class="flex h-14 w-14 items-center justify-center rounded-full bg-white text-xl font-semibold text-moss">
+                1
+              </div>
+              <h3 class="mt-6 text-2xl font-serif text-ink">予約する</h3>
+              <p class="mt-4 text-sm leading-7 text-ink/70">
+                Square予約またはLINEからご希望日時を選択。初めての方も気軽にご相談いただけます。
+              </p>
+            </div>
+            <div class="rounded-[2rem] bg-sand p-8 shadow-soft">
+              <div class="flex h-14 w-14 items-center justify-center rounded-full bg-white text-xl font-semibold text-moss">
+                2
+              </div>
+              <h3 class="mt-6 text-2xl font-serif text-ink">テーマを見つける</h3>
+              <p class="mt-4 text-sm leading-7 text-ink/70">
+                今の悩みや繰り返しているパターンを対話しながら整理し、潜在意識のテーマを探っていきます。
+              </p>
+            </div>
+            <div class="rounded-[2rem] bg-sand p-8 shadow-soft">
+              <div class="flex h-14 w-14 items-center justify-center rounded-full bg-white text-xl font-semibold text-moss">
+                3
+              </div>
+              <h3 class="mt-6 text-2xl font-serif text-ink">整えて、日常へ戻る</h3>
+              <p class="mt-4 text-sm leading-7 text-ink/70">
+                ブロックをゆるめ、必要な感覚を再設定。セッション後に感じる変化を言葉にしながら着地します。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="py-24 sm:py-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl">
+            <p class="text-sm uppercase tracking-[0.28em] text-moss/70">Testimonials</p>
+            <h2 class="mt-4 font-serif text-4xl text-ink sm:text-5xl">
+              お客様の声
+            </h2>
+            <p class="mt-5 text-base leading-8 text-ink/72 sm:text-lg">
+              ライブサイトに掲載されているご感想をもとに、短く読みやすく再構成しています。
+            </p>
+          </div>
+          <div class="mt-12 grid gap-6 lg:grid-cols-3">
+            <blockquote class="rounded-[2rem] border border-white/70 bg-white/90 p-7 shadow-soft">
+              <p class="font-serif text-5xl leading-none text-gold">“</p>
+              <p class="mt-4 text-sm leading-8 text-ink/78">
+                ヒーリング後は心地よい眠気があり、焦燥感がやわらぎました。集中力も上がり、好きなことへ意識を向け続けやすくなった感覚があります。
+              </p>
+              <footer class="mt-6 text-sm font-medium text-moss">S様 / 女性</footer>
+            </blockquote>
+            <blockquote class="rounded-[2rem] border border-white/70 bg-white/90 p-7 shadow-soft">
+              <p class="font-serif text-5xl leading-none text-gold">“</p>
+              <p class="mt-4 text-sm leading-8 text-ink/78">
+                やさしい言葉とエネルギーに包まれるような時間でした。終わったあとも感動が残り、心が深くほどけていく感じがありました。
+              </p>
+              <footer class="mt-6 text-sm font-medium text-moss">N様 / 女性</footer>
+            </blockquote>
+            <blockquote class="rounded-[2rem] border border-white/70 bg-white/90 p-7 shadow-soft">
+              <p class="font-serif text-5xl leading-none text-gold">“</p>
+              <p class="mt-4 text-sm leading-8 text-ink/78">
+                マンツーマンで進度を合わせてもらえたので、無理なく理解を深められました。質問しやすく、安心して取り組めたことが大きかったです。
+              </p>
+              <footer class="mt-6 text-sm font-medium text-moss">F様 / セルフヒーリングコース修了</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="pb-24 sm:pb-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="overflow-hidden rounded-[2.5rem] bg-[#243030] px-6 py-12 text-white shadow-glow sm:px-10 lg:px-14">
+            <div class="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+              <div>
+                <p class="text-sm uppercase tracking-[0.28em] text-white/60">Ready For A Shift?</p>
+                <h2 class="mt-4 font-serif text-4xl leading-tight sm:text-5xl">
+                  軽くなりたい、
+                  <span class="block text-sand">その感覚から始めてみませんか。</span>
+                </h2>
+                <p class="mt-5 max-w-2xl text-base leading-8 text-white/78 sm:text-lg">
+                  セッション予約をすぐに進めたい方はSquareへ。
+                  まず相談してみたい方はLINEから気軽にメッセージを送れます。
+                </p>
+                <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+                  <a
+                    href="https://la-zow.square.site/"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="inline-flex items-center justify-center rounded-full bg-sand px-7 py-4 text-sm font-semibold text-ink transition hover:-translate-y-1 hover:bg-white"
+                  >
+                    セッションを予約する
+                  </a>
+                  <a
+                    href="https://lin.ee/ajvKGGu"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="inline-flex items-center justify-center rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:bg-white/10"
+                  >
+                    LINEで相談する
+                  </a>
+                </div>
+              </div>
+
+              <div class="rounded-[2rem] bg-white/10 p-6 backdrop-blur-sm">
+                <p class="text-sm font-medium text-sand">Free Guide / Email Signup</p>
+                <p class="mt-3 text-sm leading-7 text-white/74">
+                  無料ガイド配布やメール登録を設置したい場合のために、軽いフォームUIも入れています。
+                </p>
+                <form id="email-form" class="mt-6 space-y-4">
+                  <label class="block">
+                    <span class="mb-2 block text-sm text-white/78">メールアドレス</span>
+                    <input
+                      type="email"
+                      required
+                      placeholder="you@example.com"
+                      class="w-full rounded-2xl border border-white/20 bg-white/95 px-4 py-3 text-sm text-ink outline-none transition focus:border-gold"
+                    />
+                  </label>
+                  <button
+                    type="submit"
+                    class="inline-flex w-full items-center justify-center rounded-2xl bg-white px-5 py-3 text-sm font-semibold text-ink transition hover:bg-sand"
+                  >
+                    無料ガイドを受け取る
+                  </button>
+                  <p id="email-success" class="hidden text-sm text-sand">
+                    ありがとうございます。メール登録導線のUIが動作しています。配信サービス接続時はこのフォームをそのまま差し替えできます。
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-moss/10 bg-[#f5f1ea] py-12">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <p class="font-serif text-3xl text-moss">La Zow</p>
+            <p class="mt-4 text-sm leading-7 text-ink/70">
+              シータヒーリングを通して、心の静けさと人生の流れを整えるための個人セッション。
+            </p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-moss/70">Navigation</p>
+            <ul class="mt-4 space-y-3 text-sm text-ink/72">
+              <li><a class="transition hover:text-moss" href="#about-theta">シータヒーリングとは</a></li>
+              <li><a class="transition hover:text-moss" href="#benefits">変化と体感</a></li>
+              <li><a class="transition hover:text-moss" href="#practitioner">自己紹介</a></li>
+              <li><a class="transition hover:text-moss" href="#testimonials">お客様の声</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-moss/70">Contact</p>
+            <ul class="mt-4 space-y-3 text-sm text-ink/72">
+              <li>
+                <a class="transition hover:text-moss" href="https://la-zow.square.site/" target="_blank" rel="noreferrer">
+                  予約ページ
+                </a>
+              </li>
+              <li>
+                <a class="transition hover:text-moss" href="https://lin.ee/ajvKGGu" target="_blank" rel="noreferrer">
+                  公式LINE
+                </a>
+              </li>
+              <li>
+                <a class="transition hover:text-moss" href="https://www.instagram.com/haruna_lazow/" target="_blank" rel="noreferrer">
+                  Instagram
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-moss/70">Call To Action</p>
+            <p class="mt-4 text-sm leading-7 text-ink/72">
+              はじめての方も、迷っている段階の方も歓迎です。
+            </p>
+            <a
+              href="https://la-zow.square.site/"
+              target="_blank"
+              rel="noreferrer"
+              class="mt-5 inline-flex rounded-full bg-moss px-5 py-3 text-sm font-medium text-white transition hover:bg-ink"
+            >
+              今すぐ予約する
+            </a>
+          </div>
+        </div>
+        <div class="mt-10 border-t border-moss/10 pt-6 text-sm text-ink/55">
+          © 2026 La Zow. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const emailForm = document.getElementById("email-form");
+      const emailSuccess = document.getElementById("email-success");
+
+      emailForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        emailSuccess.classList.remove("hidden");
+        emailForm.reset();
+      });
+    </script>
+  </body>
+</html>
